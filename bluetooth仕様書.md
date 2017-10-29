@@ -1,5 +1,3 @@
-# bluetooth仕様書
-
 ## bluetooth接続開始メソッド(スキャン → 接続 → サービス探索 → キャラクタリスティック探索)
 ```startConnectPeripheral()```
 
